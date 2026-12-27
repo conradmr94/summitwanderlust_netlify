@@ -27,3 +27,7 @@ The site will be available at `http://localhost:5173` (or another port if 5173 i
 - `npm run dev` - Start the development server
 - `npm run build` - Build for production
 - `npm run preview` - Preview the production build locally
+
+## Hosting
+
+The site runs on Cloudflare Workers static assets (`wrangler.jsonc`). Cloudflare runs `npm run build` and `npm run deploy` on every push to `main`. Redirects are in `public/_redirects` and headers in `public/_headers`. Videos go through `cloudflare/worker.mjs`, because Safari needs byte ranges to play them.
