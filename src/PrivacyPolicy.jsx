@@ -4,7 +4,6 @@ import { ArrowLeft, Shield } from 'lucide-react';
 
 const PrivacyPolicy = () => {
   const navigate = useNavigate();
-  const currentDate = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-stone-50 to-stone-100 text-stone-900">
@@ -26,7 +25,7 @@ const PrivacyPolicy = () => {
             <Shield className="w-8 h-8 text-blue-500" />
             <div>
               <h1 className="text-3xl md:text-4xl font-semibold text-stone-900">Privacy Policy for BreatheMindful</h1>
-              <p className="text-sm text-stone-600 mt-1">Last Updated: {currentDate}</p>
+              <p className="text-sm text-stone-600 mt-1">Last Updated: November 24, 2026</p>
             </div>
           </div>
 
